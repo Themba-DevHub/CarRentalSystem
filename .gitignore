@@ -1,0 +1,17 @@
+# Build artifacts
+/build/
+/dist/
+
+# NetBeans specific
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+/nbproject/project.xml.orig
+/nbproject/project.properties.orig
+
+# Runtime data (optional: comment out if you want to ship with data)
+/data/
+
+# OS specific
+Thumbs.db
+.DS_Store
